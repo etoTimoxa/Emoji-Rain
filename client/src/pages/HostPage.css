@@ -1,0 +1,256 @@
+.host-page {
+  min-height: 100vh;
+  background: #f5f5f8;
+  color: #1a1a2e;
+  padding: 24px 16px 48px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.host-container {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.host-header {
+  margin-bottom: 24px;
+}
+
+.host-header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.host-room-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.host-room-badge button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  padding: 4px;
+}
+
+.host-copied {
+  color: #2ecc71;
+  font-size: 0.85rem;
+}
+
+.host-status {
+  color: #e74c3c;
+  font-size: 0.85rem;
+}
+
+.host-section {
+  background: white;
+  border: 1px solid #e0e0ea;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.host-section h2,
+.host-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  margin: 0 0 12px;
+  color: #666680;
+}
+
+.host-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.host-link-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: #f5f5f8;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.host-link-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.host-link-actions button,
+.host-link-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid #e0e0ea;
+  background: white;
+  color: #666;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.host-qr {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.host-qr p {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 8px;
+}
+
+.host-mode-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.host-mode-btn {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e0e0ea;
+  background: #f5f5f8;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.host-mode-btn.active {
+  border-color: #6c5ce7;
+  background: rgba(108, 92, 231, 0.1);
+  color: #6c5ce7;
+}
+
+.host-speed-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.host-speed-btn {
+  flex: 1;
+  min-width: 70px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e0e0ea;
+  background: #f5f5f8;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.host-speed-btn.active {
+  border-color: #6c5ce7;
+  color: #6c5ce7;
+}
+
+.host-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.host-burst-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #e74c3c;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.host-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #e0e0ea;
+  background: #f5f5f8;
+  cursor: pointer;
+}
+
+.host-speaker-form {
+  display: flex;
+  gap: 8px;
+}
+
+.host-speaker-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e0e0ea;
+  font-size: 0.95rem;
+}
+
+.host-speaker-form button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #6c5ce7;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.host-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.host-top span {
+  background: #f5f5f8;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.host-msg {
+  text-align: center;
+  color: #2ecc71;
+  font-size: 0.9rem;
+  margin: 8px 0;
+}
+
+.host-delete-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #e74c3c;
+  border-radius: 10px;
+  background: transparent;
+  color: #e74c3c;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.host-hint {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.host-hint a {
+  color: #6c5ce7;
+  text-decoration: none;
+  font-weight: 600;
+}

@@ -1,0 +1,23 @@
+{
+  "name": "emoji-rain",
+  "version": "1.0.0",
+  "description": "Экран-реактор (Emoji Rain) — интерактивные эмодзи-реакции для мероприятий",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"node server.js\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "node server.js",
+    "local": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

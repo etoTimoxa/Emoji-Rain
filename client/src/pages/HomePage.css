@@ -1,0 +1,107 @@
+.home-page {
+  min-height: 100vh;
+  background: #0a0a0f;
+  color: #f0f0f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.home-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.home-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.home-subtitle {
+  text-align: center;
+  color: #8888a0;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.home-card {
+  background: #16161f;
+  border: 1px solid #2a2a3a;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.home-card--secondary {
+  background: #12121a;
+}
+
+.home-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.home-card label {
+  font-size: 0.85rem;
+  color: #8888a0;
+}
+
+.home-card input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #2a2a3a;
+  background: #0a0a0f;
+  color: #f0f0f5;
+  font-size: 1rem;
+}
+
+.home-btn {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.home-btn--primary {
+  background: #6c5ce7;
+  color: white;
+}
+
+.home-btn--primary:hover:not(:disabled) {
+  background: #5a4bd1;
+}
+
+.home-btn--primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.home-btn--secondary {
+  background: transparent;
+  border: 1px solid #6c5ce7;
+  color: #6c5ce7;
+}
+
+.home-btn--secondary:hover {
+  background: rgba(108, 92, 231, 0.1);
+}
+
+.home-error {
+  text-align: center;
+  color: #e74c3c;
+  margin-top: 8px;
+}
